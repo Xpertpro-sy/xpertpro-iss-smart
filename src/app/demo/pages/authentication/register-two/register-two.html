@@ -1,0 +1,65 @@
+<div class="container-login">
+    <div class="content-login">
+      <!-- // logo  -->
+      <div class="logo">
+        <img src="assets/images/iss-logo 1.png" alt="logo">
+      </div>
+      <!-- // text title  -->
+      <div class="title-login">
+        <i class="ri-sparkling-2-fill"></i>
+        <p>La meilleure Plateforme d’éducation au Mali</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="container-login">
+    <div class="content-login">
+      <!-- // cadre input login  -->
+      <div class="content-cadre-input-login">
+        <form class="cadre-input-login">
+          <!-- // title  -->
+          <h5 class="title-welcome">Bienvenue !</h5>
+          <!-- // paragraphe -->
+          <p class="para-welcome">2- Saisir votre adresse.</p>
+          <!-- // Pays -->
+          <div class="fiel">
+            <label for="firtName" class="label">Pays</label>
+            <select class="input-fiel input-fiel-position" name="" id="">
+              <option value="">Sélectionner</option>
+              <option value="Homme">Mali</option>
+              <option value="Homme">Côte d'Ivoire</option>
+              <option value="Homme">Sénégal</option>
+            </select>
+            <div class="icon-fiel-left"><i class="ri-earth-line"></i></div>
+          </div>
+          <div class="double">
+            <!-- // Ville -->
+            <div class="fiel">
+              <label for="lastName" class="label">Ville</label>
+              <input type="text" class="input-fiel input-fiel-position" name="lastName" placeholder="Bamako">
+              <div class="icon-fiel-left"><i class="ri-community-fill"></i></div>
+            </div>
+            <!-- // Addresse  -->
+            <div class="fiel">
+              <label for="firtName" class="label">Addresse</label>
+              <input type="text" class="input-fiel input-fiel-position" name="firtName" placeholder="Faladie sema">
+              <div class="icon-fiel-left"><i class="ri-road-map-fill"></i></div>
+            </div>
+          </div>
+          <!-- // Button Connexion  -->
+           <div class="btn-content">
+            <div class="btn" (click)="goToRegisterThree()">Suivant <i class="ri-arrow-right-line"></i></div>
+           </div>
+  
+        </form>
+  
+        <div class="cadre-input-login-compte">
+          <p class="quiz-compte">Vous avez déjà un compte ?</p>
+          <p class="compte-login" (click)="goToLogin()">Se connecter.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+      

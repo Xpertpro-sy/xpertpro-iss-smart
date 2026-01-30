@@ -1,0 +1,74 @@
+<div class="container-login">
+  <div class="content-login">
+    <!-- // logo  -->
+    <div class="logo">
+      <img src="assets/images/iss-logo 1.png" alt="logo">
+    </div>
+    <!-- // text title  -->
+    <div class="title-login">
+      <i class="ri-sparkling-2-fill"></i>
+      <p>La meilleure Plateforme d’éducation au Mali</p>
+    </div>
+  </div>
+</div>
+
+<div class="container-login">
+  <div class="content-login">
+    <!-- // cadre input login  -->
+    <div class="content-cadre-input-login">
+      <form class="cadre-input-login">
+        <!-- // title  -->
+        <h5 class="title-welcome">Bienvenue !</h5>
+        <!-- // paragraphe -->
+        <p class="para-welcome">1- Saisir vos informations personnelles.</p>
+        <!-- // Nom de famille & Prénom -->
+        <div class="double">
+          <!-- // Nom de famille -->
+          <div class="fiel">
+            <label for="lastName" class="label">Nom de famille</label>
+            <input type="text" class="input-fiel input-fiel-position" name="lastName" placeholder="KONE">
+            <div class="icon-fiel-left"><i class="ri-user-fill"></i></div>
+          </div>
+          <!-- // Prénom  -->
+          <div class="fiel">
+            <label for="firtName" class="label">Prénom</label>
+            <input type="text" class="input-fiel input-fiel-position" name="firtName" placeholder="Mohamed Lamine">
+            <div class="icon-fiel-left"><i class="ri-user-fill"></i></div>
+          </div>
+        </div>
+        <!-- // Téléphone & Genre -->
+        <div class="double">
+          <!-- // Téléphone -->
+          <div class="fiel">
+            <label for="lastName" class="label">Téléphone</label>
+            <input type="number" class="input-fiel input-fiel-position" name="lastName" placeholder="+22390909090">
+            <div class="icon-fiel-left"><i class="ri-phone-line"></i></div>
+          </div>
+          <!-- // Prénom  -->
+          <div class="fiel">
+            <label for="firtName" class="label">Genre</label>
+            <select class="input-fiel input-fiel-position" name="" id="">
+              <option value="">Sélectionner</option>
+              <option value="Homme">Homme</option>
+              <option value="Femme">Femme</option>
+            </select>
+            <div class="icon-fiel-left"><i class="ri-user-fill"></i></div>
+          </div>
+        </div>
+        <!-- // Button Connexion  -->
+         <div class="btn-content">
+          <div class="btn" (click)="goToRegisterTwo()">Suivant <i class="ri-arrow-right-line"></i></div>
+         </div>
+
+      </form>
+
+      <div class="cadre-input-login-compte">
+        <p class="quiz-compte">Vous avez déjà un compte ?</p>
+        <p class="compte-login" (click)="goToLogin()">Se connecter.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    
